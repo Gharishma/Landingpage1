@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SoundBeat - Product Page</title>
+
+    <style>
+        /* Basic styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: black;
+            transition: 0.3s;
+        }
+
+        /* Dark mode */
+        .dark {
+            background-color: #1e1e2f;
+            color: white;
+        }
+
+        /* Navigation bar using Flexbox */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #333;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Hero section using Flexbox */
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 60px 30px;
+            text-align: center;
+        }
+
+        .product {
+            font-size: 120px;
+        }
+
+        .hero button {
+            background-color: #007bff;
+            color: white;
+        }
+
+        /* Features using Grid */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: #eeeeee;
+            color: black;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .dark .card {
+            background-color: #383850;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        /* For mobile screens */
+        @media (max-width: 600px) {
+            .hero {
+                flex-direction: column;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>SoundBeat</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button onclick="toggleMode()">Dark / Light</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div>
+            <h1>SoundBeat Wireless Headphones</h1>
+
+            <p>Experience music with amazing sound quality.</p>
+
+            <h2>Price: ₹1,999</h2>
+
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product">
+            <h1>🎧</h1>
+            <p>Wireless Headphones</p>
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <h2 style="text-align:center;">Our Features</h2>
+
+    <section class="features" id="features">
+
+        <div class="card">
+            <h3>🎵 High Quality Sound</h3>
+            <p>Enjoy clear and powerful audio.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔋 Long Battery</h3>
+            <p>Listen to music for longer hours.</p>
+        </div>
+
+        <div class="card">
+            <h3>📶 Wireless</h3>
+            <p>Connect easily using Bluetooth.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact: soundbeat@gmail.com</p>
+        <p>© 2026 SoundBeat</p>
+    </footer>
+
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
